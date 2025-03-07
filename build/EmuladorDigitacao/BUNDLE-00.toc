@@ -1,0 +1,3 @@
+([('EmuladorDigitacao',
+   '/Users/mauro_johan/dev/1_intelispost/apps/test/barcode_simulator/dist/EmuladorDigitacao',
+   'EXECUTABLE')],)
